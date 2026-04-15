@@ -6,6 +6,7 @@ const NAV_LINKS = [
   { to: '/', label: 'Home' },
   { to: '/about', label: 'About' },
   { to: '/events', label: 'Events' },
+  { to: '/chapters', label: 'Chapters' },
   { to: '/team', label: 'Team' },
   { to: '/blog', label: 'Blog' },
   { to: '/contact', label: 'Contact' },
@@ -41,39 +42,38 @@ export function SiteHeader() {
 
   return (
     <header
-      className={`sticky top-0 z-50 w-full bg-white transition-shadow duration-200 ${
-        scrolled ? 'shadow-md' : 'border-b border-slate-200'
-      }`}
+      className={`sticky top-0 z-50 w-full bg-white transition-shadow duration-200 ${scrolled ? 'shadow-md' : 'border-b border-slate-200'
+        }`}
       role="banner"
     >
       <div className="mx-auto max-w-[1440px] px-4 md:px-8 lg:px-16">
         <div className="flex h-16 items-center justify-between md:h-20">
 
           {/* Left: ChapterWordmark — site identifier */}
-            <Link
-              to="/"
-              aria-label="MIT-ADT University IEEE Student Branch — go to home page"
-              className="flex items-center gap-3 focus-visible:outline-2 focus-visible:outline-ieee-blue"
-            >
-              {/* IEEE Circle Badge */}
-              <img
-                src="/Logo.webp"
-                alt="IEEE ADYPSOE Student Branch Logo"
-                className="h-12 w-12 rounded-full object-contain md:h-14 md:w-14"
-                width={56}
-                height={56}
-              />
+          <Link
+            to="/"
+            aria-label="MIT-ADT University IEEE Student Branch — go to home page"
+            className="flex items-center gap-3 focus-visible:outline-2 focus-visible:outline-ieee-blue"
+          >
+            {/* IEEE Circle Badge */}
+            <img
+              src="/Logo.webp"
+              alt="IEEE ADYPSOE Student Branch Logo"
+              className="h-12 w-12 rounded-full object-contain md:h-14 md:w-14"
+              width={56}
+              height={56}
+            />
 
-              {/* College & Chapter Text */}
-              <div className="flex flex-col leading-tight">
-                <span className="text-sm font-bold text-slate-900 md:text-base">
-                  ADYPSOE
-                </span>
-                <span className="text-xs font-semibold uppercase tracking-wide text-ieee-blue">
-                  IEEE Student Branch
-                </span>
-              </div>
-            </Link>
+            {/* College & Chapter Text */}
+            <div className="flex flex-col leading-tight">
+              <span className="text-sm font-bold text-slate-900 md:text-base">
+                ADYPSOE
+              </span>
+              <span className="text-xs font-semibold uppercase tracking-wide text-ieee-blue">
+                IEEE Student Branch
+              </span>
+            </div>
+          </Link>
 
           {/* Center/Right: Desktop Navigation */}
           <nav
@@ -84,11 +84,10 @@ export function SiteHeader() {
               <Link
                 key={to}
                 to={to}
-                className={`text-sm font-semibold transition-colors hover:text-ieee-blue ${
-                  isActive(to)
-                    ? 'border-b-2 border-ieee-blue pb-0.5 text-ieee-blue'
-                    : 'text-slate-600'
-                }`}
+                className={`text-sm font-semibold transition-colors hover:text-ieee-blue ${isActive(to)
+                  ? 'border-b-2 border-ieee-blue pb-0.5 text-ieee-blue'
+                  : 'text-slate-600'
+                  }`}
               >
                 {label}
               </Link>
@@ -159,9 +158,8 @@ export function SiteHeader() {
                 <li key={to}>
                   <Link
                     to={to}
-                    className={`block rounded-md px-4 py-2.5 text-sm font-semibold transition-colors hover:bg-slate-50 hover:text-ieee-blue ${
-                      isActive(to) ? 'text-ieee-blue' : 'text-slate-700'
-                    }`}
+                    className={`block rounded-md px-4 py-2.5 text-sm font-semibold transition-colors hover:bg-slate-50 hover:text-ieee-blue ${isActive(to) ? 'text-ieee-blue' : 'text-slate-700'
+                      }`}
                   >
                     {label}
                   </Link>
