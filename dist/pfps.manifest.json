@@ -1,5 +1,5 @@
 {
-  "created": "2026-03-01T05:39:11.582Z",
+  "created": "2026-03-02T03:36:57.254Z",
   "note": "Flat map of { photoKey: dataURI }. Fetch /pfps.bin, decompress gzip, JSON.parse.",
   "assets": [
     {
@@ -45,6 +45,27 @@
       "compressionRatio": "-27.1%"
     },
     {
+      "key": "Dr_Ankita_Tidake_Counselor",
+      "outputFile": "C:\\Coding\\IEEE\\Data\\Images\\Output\\webp\\Dr_Ankita_Tidake_Counselor.webp",
+      "outputBytes": 11436,
+      "originalBytes": 123495,
+      "compressionRatio": "90.7%"
+    },
+    {
+      "key": "Durgesh_Chaudhari_Research_Publication_Funding_Lead",
+      "outputFile": "C:\\Coding\\IEEE\\Data\\Images\\Output\\webp\\Durgesh_Chaudhari_Research_Publication_Funding_Lead.webp",
+      "outputBytes": 18500,
+      "originalBytes": 448002,
+      "compressionRatio": "95.9%"
+    },
+    {
+      "key": "Harshada_Gore_Photography_Member",
+      "outputFile": "C:\\Coding\\IEEE\\Data\\Images\\Output\\webp\\Harshada_Gore_Photography_Member.webp",
+      "outputBytes": 22304,
+      "originalBytes": 114943,
+      "compressionRatio": "80.6%"
+    },
+    {
       "key": "Jiya_Sharma_Event_Management_Lead",
       "outputFile": "C:\\Coding\\IEEE\\Data\\Images\\Output\\webp\\Jiya_Sharma_Event_Management_Lead.webp",
       "outputBytes": 23102,
@@ -54,9 +75,9 @@
     {
       "key": "Krunal_Patil_Webmaster_Member",
       "outputFile": "C:\\Coding\\IEEE\\Data\\Images\\Output\\webp\\Krunal_Patil_Webmaster_Member.webp",
-      "outputBytes": 85794,
-      "originalBytes": 6447890,
-      "compressionRatio": "98.7%"
+      "outputBytes": 26234,
+      "originalBytes": 1782324,
+      "compressionRatio": "98.5%"
     },
     {
       "key": "Mohd_Ali_Pathan_Vice_Chair",
@@ -155,6 +176,13 @@
       "outputBytes": 66898,
       "originalBytes": 278399,
       "compressionRatio": "76.0%"
+    },
+    {
+      "key": "Swarali_Khatale_Research_Publication_Funding_Member",
+      "outputFile": "C:\\Coding\\IEEE\\Data\\Images\\Output\\webp\\Swarali_Khatale_Research_Publication_Funding_Member.webp",
+      "outputBytes": 49012,
+      "originalBytes": 174538,
+      "compressionRatio": "71.9%"
     }
   ]
 }
