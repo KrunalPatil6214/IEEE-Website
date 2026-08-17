@@ -1,5 +1,4 @@
 import { useState, useEffect, useRef } from "react";
-import { useTheme } from "./new";
 import OscilloscopeCanvas from "./OscilloscopeCanvas";
 
 function useCountUp(target: number, duration = 2000, start = false) {
@@ -121,7 +120,6 @@ function StatCell({ value, suffix, label, unit, pct, delay, color }: {
 }
 
 export default function StatsSection() {
-  const { isDark } = useTheme();
   const [oscInView, setOscInView] = useState(false);
   const oscRef = useRef<HTMLDivElement>(null);
 

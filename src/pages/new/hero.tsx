@@ -1,5 +1,4 @@
 import { useState, useEffect } from "react";
-import { useTheme } from "./new";
 
 // Hoisted outside component per React best practices
 const TYPE_LINES = [
@@ -149,7 +148,6 @@ function PCBIllustration() {
 }
 
 export default function HeroSection() {
-  const { isDark } = useTheme();
   const [typedText, setTypedText] = useState("");
   const [typeIndex, setTypeIndex] = useState(0);
   const [lineIdx, setLineIdx] = useState(0);
