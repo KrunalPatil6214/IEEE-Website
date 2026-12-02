@@ -9,16 +9,20 @@ import { lazy, Suspense } from 'react';
 
 // ── All pages lazy — including Home.
 // This stops home.tsx (98 KB) being parsed on every other route.
-const HomePage       = lazy(() => import('./pages/home'));
-const AboutPage      = lazy(() => import('./pages/about'));
-const EventsPage     = lazy(() => import('./pages/events'));
-const TeamPage       = lazy(() => import('./pages/team'));
+const HomePage = lazy(() => import('./pages/home'));
+const AboutPage = lazy(() => import('./pages/about'));
+const EventsPage = lazy(() => import('./pages/events'));
+const ChaptersPage = lazy(() => import('./pages/chapters'));
+const ChapterPage = lazy(() => import('./pages/ChapterPage'));
+// const SensorCouncilPage = lazy(() => import('./pages/sensor-council')); 
+const TeamPage = lazy(() => import('./pages/team'));
 // const BlogPage       = lazy(() => import('./pages/blog'));
 // const BlogPostPage   = lazy(() => import('./pages/blog-post'));
 // const ContactPage    = lazy(() => import('./pages/contact'));
 // const JoinPage       = lazy(() => import('./pages/join'));
-const NotFoundPage   = lazy(() => import('./pages/not-found'));
+const NotFoundPage = lazy(() => import('./pages/not-found'));
 const ComingSoonPage = lazy(() => import('./pages/coming-soon'));
+const NewPage = lazy(() => import('./pages/new/new'));  
 
 function PageLoader() {
   return (
@@ -66,18 +70,21 @@ function App() {
       <BrowserRouter>
         <Routes>
           <Route element={<Layout />}>
-            <Route path="/"            element={<HomePage />} />
-            <Route path="/about"       element={<AboutPage />} />
-            <Route path="/events"      element={<EventsPage />} />
+            <Route path="/" element={<HomePage />} />
+            <Route path="/about" element={<AboutPage />} />
+            <Route path="/events" element={<EventsPage />} />
             <Route path="/events/:slug" element={<ComingSoonPage />} />
-            <Route path="/team"        element={<TeamPage />} />
-            <Route path="/blog"        element={<ComingSoonPage />} />
-            <Route path="/blog/:slug"  element={<ComingSoonPage />} />
-            <Route path="/contact"     element={<ComingSoonPage />} />
-            <Route path="/join"        element={<ComingSoonPage />} />
+            <Route path="/chapters" element={<ChaptersPage />} />
+            <Route path="/chapters/:chapterId" element={<ChapterPage />} />
+            <Route path="/team" element={<TeamPage />} />
+            <Route path="/blog" element={<ComingSoonPage />} />
+            <Route path="/blog/:slug" element={<ComingSoonPage />} />
+            <Route path="/contact" element={<ComingSoonPage />} />
+            <Route path="/join" element={<ComingSoonPage />} />
             <Route path="/coming-soon" element={<ComingSoonPage />} />
-            <Route path="*"            element={<NotFoundPage />} />
+            <Route path="*" element={<NotFoundPage />} />
           </Route>
+          <Route path="/new" element={<NewPage />} />
         </Routes>
       </BrowserRouter>
     </HelmetProvider>
